@@ -18,7 +18,8 @@ L'objectif de ce projet est de transformer des données de recrutement brutes en
 ## 🚀 Aperçu du Dashboard
 *(<img width="1920" height="1040" alt="vue_generale_bmo png2" src="https://github.com/user-attachments/assets/cf776118-41f6-4720-9dbe-a02163d6152a" />
 )*
-![Capture d'écran du Dashboard](ton_image_1.png)
+![Capture d'écran du Dashboard](<img width="1920" height="1040" alt="vue_generale_bmo" src="https://github.com/user-attachments/assets/2c4083db-8771-415b-a6f6-1a4bba4320c2" />
+)
 
 ## 📈 Analyse & Insights
 Grâce à ce rapport, j'ai pu mettre en évidence :
