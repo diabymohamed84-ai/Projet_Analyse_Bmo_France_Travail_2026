@@ -23,9 +23,9 @@ L'objectif de ce projet est de transformer des données de recrutement brutes en
 
 ## 📈 Analyse & Insights
 Grâce à ce rapport, j'ai pu mettre en évidence :
-- **Le point critique :** Le département [Nom du département] présente le taux de tension le plus élevé.
-- **La tendance :** Une corrélation forte entre la difficulté de recrutement et la région [Nom de la région].
-- **L'impact :** Identification immédiate des métiers "pénuriques".
+- **Constat Global :** La tension du recrutement est répartie de manière homogène sur plusieurs régions, indiquant un problème structurel de manque de candidats qualifiés.
+- **Observation :** Certains métiers transverses présentent des pics de tension indépendamment de la zone géographique.
+- **L'impact :** Le dashboard permet de suivre l'évolution de cette tension en temps réel pour ajuster les canaux de diffusion des offres et optimiser le sourcing.
 
 ## 📁 Contenu du dépôt
 - `BMO_france travaille.pbix` : Le fichier source Power BI.
